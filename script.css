@@ -1,0 +1,53 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+ 
+
+
+}
+header {
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    background-color: aqua;
+}
+
+nav {
+    display: flex;
+    padding: 20px;
+    justify-content: flex-end;
+
+}
+section {
+    display: flex;
+    justify-content: center;
+    background-color: blueviolet;
+
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: bisque;
+}
+main > div {
+background-color: brown;
+padding: 30px;
+}
+
+main > nav {
+    background-color: rgb(24, 136, 99);
+    padding: 20px;
+    justify-content: space-between;
+}
+
+main > section {
+    display: flex;
+    flex-direction: column;
+ 
+    
+}
