@@ -1,0 +1,90 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+   }
+.img {
+    width: 700px;
+     height: 700px;
+     object-fit: cover;
+     justify-content: center;
+ }  
+header {
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    background-color: aqua;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header > nav {
+    display: flex;
+    gap: 20px;
+    font-size: 50px;
+}
+
+nav {
+    display: flex;
+    padding: 20px;
+    justify-content: flex-end;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    
+
+}
+section {
+    display: flex;
+    justify-content: center;
+    background-color: blueviolet;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+ 
+    padding: 0px;
+   
+
+
+}
+
+article {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: bisque;
+    object-fit: scale-down;
+   
+}
+article > section {
+    display: flex;
+    flex-direction: column;
+    
+} 
+
+article > section > div {
+background-color: brown;
+padding: 250px;
+flex-direction: column;
+justify-content: stretch;
+
+
+
+}
+i
+article > section > nav {
+    display: flex;
+    background-color: rgb(16, 17, 17);
+    padding: 0px;
+    justify-content: space-between;
+font-size: 30px;
+
+}
+
+.BTN {
+    background-color: rgb(233, 230, 230);
+    color: rgb(10, 10, 10);
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 20px;
+    justify-content: center;
+}
